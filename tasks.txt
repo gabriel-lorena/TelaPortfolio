@@ -1,0 +1,7 @@
+<!--
+REGRAS:
+    - Nomeação de classes: aboutUs_title (nome composto do pai, nome filho)
+    - Nomeação de ids: aboutUs_title (nome composto do pai, nome filho)
+    - O código deve ser escrito em inglês
+    - Os comentários devem ser em português
+-->
